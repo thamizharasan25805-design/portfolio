@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Arasan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+    <div class="cartoon-runner">
+    <img src="assets/cartoon-run.gif"alt="Cartoon Runner" />
+  </div>
+  <body>
+    <div class="transition is-active"></div>
+    <nav class="top-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </nav>
+
+    <section class="contact-section">
+      <div class="contact-container">
+        <div class="contact-info">
+          <h2>Contact</h2>
+          <p>Looking forward to hearing from you</p>
+          <p><strong>Phone</strong><br />91+8667665398</p>
+          <p><strong>Email</strong><br />thamizharasan25805@gmail.com</p>
+          <p><strong>Linked in</strong><br /><div class="social-icons">
+            <a
+              href="https://www.linkedin.com/in/thamizharasan-k-6aa67321a"
+              target="_blank"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div></p>
+        </div>
+
+        <!-- ✅ Updated Form for PHP -->
+        <form class="contact-form" action="contact.php" method="POST">
+          <div class="form-row">
+            <input
+              type="text"
+              name="first_name"
+              placeholder="First Name *"
+              required
+            />
+            <input
+              type="text"
+              name="last_name"
+              placeholder="Last Name *"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <input type="email" name="email" placeholder="Email *" required />
+            <input type="text" name="subject" placeholder="Subject" />
+          </div>
+          <textarea name="message" placeholder="Message"></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+    <script src="transition.js"></script>
+  </body>
+</html>

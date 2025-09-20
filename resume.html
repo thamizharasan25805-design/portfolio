@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume - Thamizharasan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <div class="cartoon-runner">
+    <img src="assets/cartoon-run.gif" alt="Cartoon Runner" />
+  </div>
+  <body>
+    <div class="transition is-active"></div>
+    <nav class="top-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="resume-section">
+      <h1 class="resume-title">Resume</h1>
+      <!-- Skills & Expertise -->
+      <div class="resume-block">
+        <h2 class="resume-subtitle">Skills &amp; Expertise</h2>
+        <div class="skills-grid">
+          <div class="skill-card html">
+            <i class="fab fa-html5"></i>
+            <span>HTML / CSS / JS</span>
+          </div>
+          <div class="skill-card react">
+            <i class="fab fa-react"></i>
+            <span>React.js</span>
+          </div>
+          <div class="skill-card angular">
+            <i class="fab fa-angular"></i>
+            <span>AngularJS</span>
+          </div>
+          <div class="skill-card node">
+            <i class="fab fa-node-js"></i>
+            <span>Node.js</span>
+          </div>
+          <div class="skill-card database">
+            <i class="fas fa-database"></i>
+            <span>MySQL / MongoDB</span>
+          </div>
+          <div class="skill-card git">
+            <i class="fab fa-git-alt"></i>
+            <span>Git & GitHub</span>
+          </div>
+        </div>
+      </div>
+
+      <style>
+        .resume-subtitle {
+          font-size: 1.5rem;
+          margin-bottom: 15px;
+        }
+
+        .skills-grid {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 20px;
+          padding-left: 110px;
+        }
+
+        .skill-card {
+          width: 120px;
+          height: 120px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          border-radius: 12px;
+          color: white;
+          font-size: 0.9rem;
+          text-align: center;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+          transition: transform 0.3s;
+        }
+
+        .skill-card i {
+          font-size: 2.5rem;
+          margin-bottom: 10px;
+        }
+
+        /* Hover effect */
+        .skill-card:hover {
+          transform: translateY(-5px);
+        }
+
+        /* Specific colors */
+        .skill-card.html {
+          background: #e34f26;
+        }
+        .skill-card.react {
+          background: #61dafb;
+          color: #000;
+        }
+        .skill-card.angular {
+          background: #dd0031;
+        }
+        .skill-card.node {
+          background: #3c873a;
+        }
+        .skill-card.database {
+          background: #4479a1;
+        }
+        .skill-card.git {
+          background: #f05032;
+        }
+      </style>
+      <hr />
+      <div class="resume-block">
+        <h2 class="resume-subtitle">Work Experience</h2>
+
+        <div class="resume-company">
+          <h5>
+            SRIT India Pvt. Ltd, Bengaluru
+            <img
+              src="assets/logo-sritold.webp"
+              alt="SRIT Logo"
+              class="company-logo"
+            />
+          </h5>
+          <div class="resume-items">
+            <div class="resume-item">
+              <span class="resume-date">(May 2025 – Present)</span>
+              <div class="resume-info">
+                <h3>Associate Software Test Engineer</h3>
+                <p>
+                  Contributing to the development and testing of Railwire,
+                  RailTel’s national broadband and Wi-Fi service. Responsible
+                  for building and maintaining web applications, performing
+                  manual and unit testing, and supporting integration and
+                  rollout activities. Worked on BSS modules for subscriber
+                  management, billing, CRM, and network monitoring, enabling
+                  high-speed broadband delivery to urban and rural communities
+                  across India
+                </p>
+              </div>
+              <i class="fas fa-briefcase small-icon"></i>
+            </div>
+
+            <div class="resume-item">
+              <span class="resume-date">(July 2023 – May 2025)</span>
+              <div class="resume-info">
+                <h3>Frontend Developer</h3>
+                <p>
+                  Worked for 2 years as a Front-End Developer (Angular) on
+                  BSNL’s RConnect (IOBAS – Interconnect Billing and Settlements)
+                  project. Developed responsive UI components to support
+                  automated calculation of interconnect fees, settlements, and
+                  reporting, ensuring accuracy, usability, and seamless
+                  integration with backend systems.
+                </p>
+              </div>
+              <i class="fas fa-briefcase small-icon"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <style>
+        .resume-block {
+          margin-bottom: 40px;
+        }
+
+        .resume-subtitle {
+          font-size: 1.5rem;
+          margin-bottom: 15px;
+        }
+
+        .resume-company h5 {
+          font-size: 1.2rem;
+          font-weight: 600;
+          margin-bottom: 10px;
+        }
+
+        .resume-items {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .resume-item {
+          display: flex;
+          align-items: flex-start;
+          gap: 10px;
+          position: relative;
+        }
+
+        .resume-date {
+          width: 130px;
+          font-weight: 500;
+          color: #666;
+        }
+
+        .resume-info h3 {
+          margin: 0 0 5px 0;
+          font-size: 1rem;
+        }
+
+        .resume-info p {
+          margin: 0;
+          font-size: 0.95rem;
+          color: #333;
+        }
+        .small-icon {
+          font-size: 1rem;
+          color: #666;
+          margin-left: auto;
+        }
+        .company-logo {
+          width: 60px;
+          height: auto;
+          margin-left: 8px;
+          vertical-align: middle;
+        }
+      </style>
+
+      <hr />
+
+      <!-- Education -->
+      <div class="resume-block">
+        <h2 class="resume-subtitle">Education</h2>
+        <div class="resume-items">
+          <!-- MCA -->
+          <div class="resume-item">
+            <span class="resume-date">2024 – pursuing</span>
+            <img
+              src="assets/logo2.png"
+              alt="Alagappa University Logo"
+              class="edu-logo"
+            />
+            <div class="resume-info">
+              <h3>Master’s Degree - MCA</h3>
+              <p>
+                ALAGAPPA UNIVERSITY – Currently, I am pursuing my MCA (Master of
+                Computer Applications) at Alagappa University, where I am
+                deepening my knowledge in advanced programming, database
+                management, and software engineering. Every day, I am learning
+                to apply theoretical concepts to real-world projects, enhancing
+                my analytical thinking and preparing myself to contribute
+                effectively in the tech industry.
+              </p>
+            </div>
+          </div>
+          <!-- BCA -->
+          <div class="resume-item">
+            <span class="resume-date">2020 – 2023</span>
+            <img
+              src="assets/srm.png"
+              alt="SRM University Logo"
+              class="edu-logo"
+            />
+            <div class="resume-info">
+              <h3>Bachelor’s Degree - BCA</h3>
+              <p>
+                SRM INSTITUTE OF SCIENCE AND TECHNOLOGY – I completed my BCA
+                (Bachelor of Computer Applications) from SRM Institute of
+                Science and Technology, where I developed a strong foundation in
+                computer science, programming, and software development. During
+                this time, I not only learned the technical skills needed to
+                build applications but also gained problem-solving abilities and
+                a passion for exploring new technologies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h4>Phone</h4>
+          <p>91+8667665398</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Email</h4>
+          <p>
+            <a href="mailto:thamizharasan25805@gmail.com"
+              >thamizharasan25805@gmail.com</a
+            >
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Follow Me</h4>
+          <div class="social-icons">
+            <a
+              href="https://www.linkedin.com/in/thamizharasan-k-6aa67321a"
+              target="_blank"
+            >
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <p>© 2035 By Thamizharasan.<br />Powered and secured by You 🚀</p>
+        </div>
+      </div>
+    </footer>
+    <script src="transition.js"></script>
+  </body>
+</html>
